@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/
+network_monitor_config.json
+network_monitor_config.json.tmp
+.env
